@@ -18,3 +18,5 @@ export const projects = [
       "A guide concept for collecting and sharing places to eat around my community.",
   },
 ];
+
+export type Project = (typeof projects)[number];
